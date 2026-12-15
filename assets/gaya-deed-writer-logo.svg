@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" role="img" aria-labelledby="t">
+  <title id="t">Gaya Deed Writer – Shahnawaz Ahmad</title>
+  <!-- Emblem -->
+  <circle cx="40" cy="40" r="36" fill="#3a2416"/>
+  <circle cx="40" cy="40" r="31" fill="none" stroke="#b26a2a" stroke-width="1.5"/>
+  <!-- Document -->
+  <path d="M26 20h20l8 8v32H26z" fill="#faf6ee"/>
+  <path d="M46 20v8h8" fill="#e5dcc8"/>
+  <path d="M30 33h18M30 38h18M30 43h12" stroke="#3a2416" stroke-width="2" stroke-linecap="round"/>
+  <!-- Seal -->
+  <circle cx="47" cy="52" r="5" fill="#b26a2a"/>
+  <!-- Quill -->
+  <path d="M60 14c-9 4-16 13-20 26l3 1c4-12 10-20 19-25z" fill="#b26a2a"/>
+  <path d="M40 40l-2 6" stroke="#b26a2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Wordmark -->
+  <text x="88" y="38" font-family="'Space Grotesk', Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#3a2416">Gaya Deed Writer</text>
+  <text x="89" y="60" font-family="Arial, Helvetica, sans-serif" font-size="12.5" letter-spacing="2.2" fill="#a0522d">SHAHNAWAZ AHMAD</text>
+</svg>
